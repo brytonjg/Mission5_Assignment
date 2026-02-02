@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Tutoring Cost Calculator";
+}
+
+<div class="calculator-container">
+    <h2>Tutoring Cost Calculator</h2>
+    <p>Figure out how much it would cost for personalized tutoring.</p>
+
+    <div class="calculator-form">
+        <label for="hours">Hours Needed</label>
+        <input type="number" id="hours" min="1" placeholder="Enter hours" />
+
+        <label for="rate">Hourly Rate ($)</label>
+        <input type="text" id="rate" value="40" readonly />
+
+        <button id="calculateBtn">Calculate Total</button>
+
+        <label for="total">Total Cost ($)</label>
+        <input type="text" id="total" readonly />
+
+        <p id="errorMessage" class="error"></p>
+    </div>
+
+    <a asp-controller="Home" asp-action="Index" class="back-link">
+        ← Back to Home
+    </a>
+</div>
